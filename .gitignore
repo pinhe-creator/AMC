@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+phase1_results/
+phase2_results/
+phase3_results/
+phase3_results_*/
+phase4_results/
+AMC_Figs/
+figs/
+*.npz

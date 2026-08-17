@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+authors:
+  - family-names: Chen
+    given-names: Pinhe
+    affiliation: Fort Hays State University
+title: "Creditor runs and the double-edged role of information in financial contagion on multiplex networks -- code and data"
+version: "1.0.0"
+date-released: 2026-08-16
+license: MIT
